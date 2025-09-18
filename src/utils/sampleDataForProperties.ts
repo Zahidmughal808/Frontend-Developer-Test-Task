@@ -1,0 +1,86 @@
+import { Property } from "./types";
+
+export const sampleDataForProperties = (): Property[] => {
+  return [
+    {
+      id: 1,
+      title: "Modern Apartment in City Center",
+      price: 250000,
+      bedrooms: 2,
+      location: "Downtown",
+      image: "https://via.placeholder.com/300x200",
+    },
+    {
+      id: 2,
+      title: "Cozy Suburban Home",
+      price: 320000,
+      bedrooms: 3,
+      location: "Suburbs",
+      image: "https://via.placeholder.com/300x200",
+    },
+    {
+      id: 3,
+      title: "Luxury Penthouse with Skyline View",
+      price: 750000,
+      bedrooms: 4,
+      location: "Uptown",
+      image: "https://via.placeholder.com/300x200",
+    },
+    {
+      id: 4,
+      title: "Charming Countryside Cottage",
+      price: 180000,
+      bedrooms: 2,
+      location: "Countryside",
+      image: "https://via.placeholder.com/300x200",
+    },
+    {
+      id: 5,
+      title: "Beachfront Villa with Pool",
+      price: 950000,
+      bedrooms: 5,
+      location: "Seaside",
+      image: "https://via.placeholder.com/300x200",
+    },
+    {
+      id: 6,
+      title: "Affordable Studio Apartment",
+      price: 120000,
+      bedrooms: 1,
+      location: "Downtown",
+      image: "https://via.placeholder.com/300x200",
+    },
+    {
+      id: 7,
+      title: "Spacious Family House",
+      price: 400000,
+      bedrooms: 4,
+      location: "Suburbs",
+      image: "https://via.placeholder.com/300x200",
+    },
+    {
+      id: 8,
+      title: "Eco-Friendly Smart Home",
+      price: 520000,
+      bedrooms: 3,
+      location: "Green Valley",
+      image: "https://via.placeholder.com/300x200",
+    },
+    {
+      id: 9,
+      title: "Mountain Cabin Retreat",
+      price: 200000,
+      bedrooms: 2,
+      location: "Highlands",
+      image: "https://via.placeholder.com/300x200",
+    },
+    {
+      id: 10,
+      title: "Downtown Loft with Modern Design",
+      price: 310000,
+      bedrooms: 2,
+      location: "Downtown",
+      image: "https://via.placeholder.com/300x200",
+    },
+  ];
+};
